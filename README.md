@@ -2,11 +2,10 @@
 
 TBD
 * Тверь
-* [Коломна](Kolomna/ReadMe.md)
-
 
 
 2026
+* [Коломна](Kolomna/ReadMe.md)
 * [Тула - Калуга 2026](Tula_Kaluga_2026/README.md)
 
 2025
