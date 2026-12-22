@@ -16,8 +16,11 @@
 ---
 ## Что посетить в городах
 - [Тверь](yandex_new/tver_places.md)
+-- [Достопримечательности + яндекс карта](Tver/Tver.md)
 - [Торжок](yandex_new/torzhok_places.md)
+-- [Достопримечательности + яндекс карта](Torzhok/Torzhok.md)
 - [Клин](yandex_new/klin_places.md)
+-- [Достопримечательности + яндекс карта](Torzhok/Torzhok.md)
 
 
 ---

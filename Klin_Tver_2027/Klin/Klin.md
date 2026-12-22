@@ -1,5 +1,7 @@
 ## План посещения Клина
 
+[Достопримечателности на яндекс карте](https://yandex.ru/maps/routes/?ll=36.742052%2C56.334148&mode=routes&rtext=56.332650%2C36.726977~56.337831%2C36.722069~56.339502%2C36.725788~56.334967%2C36.733544~56.328419%2C36.745686&rtt=pd&ruri=ymapsbm1%3A%2F%2Forg%3Foid%3D20326382194~~ymapsbm1%3A%2F%2Forg%3Foid%3D74699412809~ymapsbm1%3A%2F%2Forg%3Foid%3D63734280630~ymapsbm1%3A%2F%2Fgeo%3Fdata%3DCgo0MzY3NjY4MTY2EmLQoNC-0YHRgdC40Y8sINCc0L7RgdC60L7QstGB0LrQsNGPINC-0LHQu9Cw0YHRgtGMLCDQmtC70LjQvSwg0YPQu9C40YbQsCDQp9Cw0LnQutC-0LLRgdC60L7Qs9C-LCA0OCIKDZT7EkIVTFBhQg%2C%2C&z=15.02)
+
 ### 1. Пешеходная часть Клина
 Клин — компактный провинциальный город, и знакомство с ним лучше всего начать с прогулки по его центральной части. Здесь приятная атмосфера, уютные кафе и магазины сувениров, где можно купить клинские ёлочные игрушки и керамику ручной работы.
 
